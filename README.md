@@ -1,6 +1,7 @@
 ## Projects
 
 ### Games
+- [Hotel Marenna](https://github.com/nxzqwx/Hotel-Marenna): first-person psychological horror in an abandoned seaside hotel (Godot, Blender)
 - [SOLAMAR '99](https://github.com/nxzqwx/SOLAMAR-99): coastal walking simulator in a PS1/Dreamcast style (Godot, Blender)
 - [SOLAMAR: Verdun Viaggio](https://github.com/nxzqwx/SOLAMAR-Verdun-Viaggio): the sequel, a first-person alpine journey
 - [SOLAMAR: Cate Biani](https://github.com/nxzqwx/SOLAMAR-Cate-Biani): graphics tech demo, one bath room
